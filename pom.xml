@@ -9,7 +9,7 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.tp</groupId>
-	<artifactId>scolarite_vanou</artifactId>
+	<artifactId>scolarite</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name/>
 	<description/>
@@ -67,7 +67,12 @@
 			<artifactId>spring-boot-starter-webmvc-test</artifactId>
 			<scope>test</scope>
 		</dependency>
-	</dependencies>
+		<dependency>
+		<groupId>org.postgresql</groupId>
+		<artifactId>postgresql</artifactId>
+		<scope>runtime</scope>
+	</dependency>
+</dependencies>
 
 	<build>
 		<plugins>
@@ -78,7 +83,7 @@
 			<plugin>
     <groupId>org.jacoco</groupId>
     <artifactId>jacoco-maven-plugin</artifactId>
-    <version>0.8.13</version>
+    <version>0.8.12</version>
     <executions>
         <execution>
             <goals>
@@ -87,7 +92,7 @@
         </execution>
         <execution>
             <id>report</id>
-            <phase>verify</phase>
+            <phase>test</phase>
             <goals>
                 <goal>report</goal>
             </goals>
