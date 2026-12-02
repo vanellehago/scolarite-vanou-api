@@ -21,6 +21,7 @@ services:
     build: .
     image: scolarite-vanou:compose
     container_name: scolarite-vanou-app
+    init: true
     depends_on:
       db:
         condition: service_healthy
